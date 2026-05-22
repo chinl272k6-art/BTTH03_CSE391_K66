@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: #f4f4f4;
+    padding: 30px;
+}
+
+.container{
+    max-width: 1100px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.top-bar{
+    margin-bottom: 20px;
+}
+
+.top-bar button{
+    padding: 10px 20px;
+    border: none;
+    background: blue;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.statistics{
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+#message{
+    margin-bottom: 15px;
+    color: green;
+    font-weight: bold;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th,
+table td{
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.action-btn{
+    padding: 6px 10px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.edit-btn{
+    background: orange;
+}
+
+.delete-btn{
+    background: red;
+}
+
+.modal{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hidden{
+    display: none;
+}
+
+.modal-content{
+    width: 400px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.modal-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.modal-header button{
+    border: none;
+    background: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input{
+    padding: 10px;
+}
+
+form button{
+    padding: 10px;
+    border: none;
+    background: green;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.error{
+    color: red;
+    font-size: 14px;
+    margin-top: -10px;
+}

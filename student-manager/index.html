@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Quản Lý Sinh Viên</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>QUẢN LÝ SINH VIÊN</h1>
+
+        <!-- THÔNG BÁO -->
+
+        <div id="message"></div>
+
+        <!-- TOP BAR -->
+
+        <div class="top-bar">
+
+            <button id="btnAdd">
+                + Thêm sinh viên
+            </button>
+
+        </div>
+
+        <!-- THỐNG KÊ -->
+
+        <div class="statistics">
+
+            <p>
+                Tổng sinh viên:
+                <span id="totalStudents">0</span>
+            </p>
+
+            <p>
+                Điểm trung bình:
+                <span id="avgScore">0</span>
+            </p>
+
+        </div>
+
+        <!-- TABLE -->
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Mã SV</th>
+
+                    <th>Họ tên</th>
+
+                    <th>Ngày sinh</th>
+
+                    <th>Lớp</th>
+
+                    <th>Điểm TB</th>
+
+                    <th>Email</th>
+
+                    <th>Hành động</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="studentTableBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- MODAL -->
+
+    <div
+        class="modal hidden"
+        id="studentModal"
+    >
+
+        <div class="modal-content">
+
+            <!-- HEADER -->
+
+            <div class="modal-header">
+
+                <h2 id="formTitle">
+                    Thêm Sinh Viên
+                </h2>
+
+                <button id="btnClose">
+                    &times;
+                </button>
+
+            </div>
+
+            <!-- FORM -->
+
+            <form id="studentForm">
+
+                <!-- MÃ SV -->
+
+                <input
+                    type="text"
+                    id="studentId"
+                    placeholder="Mã sinh viên"
+                >
+
+                <div
+                    class="error"
+                    id="idError"
+                ></div>
+
+                <!-- HỌ TÊN -->
+
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="Họ và tên"
+                >
+
+                <div
+                    class="error"
+                    id="nameError"
+                ></div>
+
+                <!-- NGÀY SINH -->
+
+                <input
+                    type="date"
+                    id="birthDate"
+                >
+
+                <div
+                    class="error"
+                    id="birthError"
+                ></div>
+
+                <!-- LỚP -->
+
+                <input
+                    type="text"
+                    id="className"
+                    placeholder="Lớp học"
+                >
+
+                <div
+                    class="error"
+                    id="classError"
+                ></div>
+
+                <!-- ĐIỂM -->
+
+                <input
+                    type="number"
+                    id="averageScore"
+                    placeholder="Điểm trung bình"
+                    min="0"
+                    max="10"
+                    step="0.1"
+                >
+
+                <div
+                    class="error"
+                    id="scoreError"
+                ></div>
+
+                <!-- EMAIL -->
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email"
+                >
+
+                <div
+                    class="error"
+                    id="emailError"
+                ></div>
+
+                <!-- BUTTON -->
+
+                <button
+                    type="submit"
+                    id="submitBtn"
+                >
+                    Lưu Sinh Viên
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
