@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý công việc</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Quản lý công việc cá nhân</h1>
+
+        <button id="openFormBtn">
+            + Thêm công việc
+        </button>
+
+        <!-- THỐNG KÊ -->
+
+        <div class="summary">
+
+            <p>
+                Tổng:
+                <span id="totalTasks">0</span>
+            </p>
+
+            <p>
+                Hoàn thành:
+                <span id="completedTasks">0</span>
+            </p>
+
+            <p>
+                Chưa hoàn thành:
+                <span id="pendingTasks">0</span>
+            </p>
+
+        </div>
+
+        <!-- DANH SÁCH -->
+
+        <div id="taskList"></div>
+
+    </div>
+
+    <!-- POPUP -->
+
+    <div class="popup hidden" id="taskPopup">
+
+        <div class="popup-content">
+
+            <h2>Thông tin công việc</h2>
+
+            <form id="taskForm">
+
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Tiêu đề công việc"
+                    required
+                >
+
+                <textarea
+                    id="description"
+                    placeholder="Mô tả"
+                ></textarea>
+
+                <input type="date" id="deadline">
+
+                <select id="priority">
+
+                    <option value="Thấp">Thấp</option>
+
+                    <option value="Trung bình">
+                        Trung bình
+                    </option>
+
+                    <option value="Cao">Cao</option>
+
+                </select>
+
+                <button type="submit" id="saveBtn">
+                    Lưu
+                </button>
+
+                <button type="button" id="closePopupBtn">
+                    Đóng
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- MESSAGE -->
+
+    <div id="message"></div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
